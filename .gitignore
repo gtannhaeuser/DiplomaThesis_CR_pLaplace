@@ -18,3 +18,6 @@ desktop.ini
 *.vtk
 *.vtu
 *.log
+docs
+CLAUDE.md
+figures
